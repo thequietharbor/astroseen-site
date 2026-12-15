@@ -232,3 +232,10 @@ strong { font-weight: 650; }
 .legal p, .legal li { color: var(--foreground-subtle); }
 .legal ul { padding-left: 22px; }
 .legal .box { background: var(--card); border-radius: var(--radius-md); padding: 24px 28px; box-shadow: var(--shadow-card); }
+.legal ol { padding-left: 22px; }
+.legal-toc { background: var(--card); border-radius: var(--radius-md); padding: 24px 28px; margin: 32px 0 8px; box-shadow: var(--shadow-card); }
+.legal-toc h2 { font-family: var(--font-sans); font-size: 14px; font-weight: 550; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 12px; color: var(--foreground-subtle); }
+.legal-toc ol { margin: 0; columns: 2; column-gap: 32px; font-size: 16px; line-height: 28px; }
+@media (max-width: 600px) { .legal-toc ol { columns: 1; } }
+.legal h2[id] { scroll-margin-top: 96px; }
+.legal .table th, .legal .table td { vertical-align: top; font-size: 15px; }
